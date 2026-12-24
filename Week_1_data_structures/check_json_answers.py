@@ -1,5 +1,5 @@
 #!/usr/bin/env python3 
-# Fall26
+# Winter27
 # Just a helper function to check if two json files are the same
 
 import numpy as np

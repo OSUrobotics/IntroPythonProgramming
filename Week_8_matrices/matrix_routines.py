@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Fall26
+# Winter27
 
 import numpy as np
 from matplotlib import pyplot as plt

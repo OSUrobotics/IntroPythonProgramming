@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Fall26
+# Winter27
 
 # The usual imports
 import numpy as np
